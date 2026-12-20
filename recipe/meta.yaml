@@ -3,7 +3,7 @@
 
 package:
   name: r-ipaddress
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f94b967a50e2205d92f651836d62449156a4129ca80016d3e70acdb5832e2906
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
